@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\iti\\c#\\HotelSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|d:\\iti\\c#\\hotelsystem\\hotelsystem\\license.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|solutionrelative:hotelsystem\\license.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|d:\\iti\\c#\\hotelsystem\\hotelsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|solutionrelative:hotelsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|d:\\iti\\c#\\hotelsystem\\hotelsystem\\context\\dapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|solutionrelative:hotelsystem\\context\\dapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|d:\\iti\\c#\\hotelsystem\\hotelsystem\\frontend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|solutionrelative:hotelsystem\\frontend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|d:\\iti\\c#\\hotelsystem\\hotelsystem\\entities\\frontendgridviewresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{300AE867-46BD-7AFB-D09B-2BA703F50B72}|HotelSystem\\HotelSystem.csproj|solutionrelative:hotelsystem\\entities\\frontendgridviewresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\Program.cs",
+              "RelativeDocumentMoniker": "HotelSystem\\Program.cs",
+              "ToolTip": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\Program.cs*",
+              "RelativeToolTip": "HotelSystem\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:03:22.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "License.Designer.cs",
+              "DocumentMoniker": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\License.Designer.cs",
+              "RelativeDocumentMoniker": "HotelSystem\\License.Designer.cs",
+              "ToolTip": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\License.Designer.cs*",
+              "RelativeToolTip": "HotelSystem\\License.Designer.cs*",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:02:44.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dapper.cs",
+              "DocumentMoniker": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\Context\\Dapper.cs",
+              "RelativeDocumentMoniker": "HotelSystem\\Context\\Dapper.cs",
+              "ToolTip": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\Context\\Dapper.cs",
+              "RelativeToolTip": "HotelSystem\\Context\\Dapper.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAowI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:15:21.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frontend.cs",
+              "DocumentMoniker": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\Frontend.cs",
+              "RelativeDocumentMoniker": "HotelSystem\\Frontend.cs",
+              "ToolTip": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\Frontend.cs",
+              "RelativeToolTip": "HotelSystem\\Frontend.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAowKcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T15:25:41.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrontendGridViewResult.cs",
+              "DocumentMoniker": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\Entities\\FrontendGridViewResult.cs",
+              "RelativeDocumentMoniker": "HotelSystem\\Entities\\FrontendGridViewResult.cs",
+              "ToolTip": "D:\\iti\\c#\\HotelSystem\\HotelSystem\\Entities\\FrontendGridViewResult.cs",
+              "RelativeToolTip": "HotelSystem\\Entities\\FrontendGridViewResult.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T15:20:14.279Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
